@@ -18,14 +18,14 @@
 <main>
 <header><h1>Engineering &amp;<br>AI projects</h1><p>Prototyping accessible technology, exploring sensor data, and building systems that connect software with the physical world.</p></header>
 <section id="projects"><h2>Selected projects</h2>
-<article><div><div class="meta">Computer vision · Accessibility</div><h3>Wearable navigation assistant</h3><p>A wearable concept that uses object detection and spoken alerts to help blind users identify objects around them.</p></div><div>
+<article><div><div class="meta">Computer vision · Accessibility</div><h3>Wearable navigation assistant</h3><p>A wearable concept that uses object detection and spoken alerts to help visually impaired users identify objects around them.</p></div><div>
 <div class="diagram"><span class="node">Camera</span> → <span class="node">YOLOv8</span> → <span class="node">Audio alerts</span></div>
-<strong>Prototype work</strong><ul><li>Set up live webcam object detection with YOLOv8 and connected detections to spoken output.</li><li>Configured a USB camera on a Raspberry Pi 4.</li></ul>
-<strong>Next steps</strong><p>Explore depth sensing, a head-mounted camera and waist-pack computer, and filtering repeated alerts. Test latency and battery life. This is not a replacement for mobility aids.</p></div></article>
-<article><div><div class="meta">Machine learning · Sensors</div><h3>HVAC anomaly detection</h3><p>Investigating whether sensor data can identify unusual HVAC behavior before comfort problems become obvious.</p></div><div>
-<div class="diagram"><span class="node">MQTT</span> → <span class="node">SQLite</span> → <span class="node">Isolation Forest</span></div>
-<strong>Prototype work</strong><ul><li>Collected temperature readings and compiled one-minute observations.</li><li>Trained an Isolation Forest and examined flagged observations on held-out data.</li></ul>
-<strong>Next steps</strong><p>Separate normal operating transitions from possible faults, then compare thermal-only models with electrical measurements using false alarms and detection lead time.</p></div></article>
+<strong>Prototype work</strong><ul><li>Set up live webcam object detection with YOLOv8 and connected detections to spoken output.</li><li>Configured a USB camera on a wearable headband using a Raspberry Pi 4 as the processing unit.</li></ul>
+<strong>Next steps</strong><p>Explore depth perception and filtering repeated alerts. Test latency and battery life. Make device more comfortable and accessible.</p></div></article>
+<article><div><div class="meta">Machine learning · Sensors</div><h3>HVAC anomaly detection</h3><p>Investigating whether noninvasive sensor data can identify unusual HVAC behavior before observable functionality issues without refrigerant pipe interference.</p></div><div>
+<div class="diagram"><span class="node">MQTT</span> → <span class="node">SQLite</span> → <span class="node">Machine Learning Algorithms</span></div>
+<strong>Prototype work</strong><ul><li>Collected temperature readings and compiled data within one minute intervals.</li><li>Trained an Isolation Forest and a Random Forest ML model and examined flagged observations on data collected across various weather conditions.</li></ul>
+<strong>Next steps</strong><p>Separate normal operating transitions from possible faults, then compare thermal-only models with electrical measurements using false alarms and detection lead time including plans to incorporate harmonics as well as sine wave integration at 8kSPS to detect rapid electrical distortion. Create circuit board to integrate edge computing instead of processing after data is transferred to cloud to reduce reliance on cloud stability. </p></div></article>
 <article><div><div class="meta">Research · Edge AI</div><h3>Edge computing research</h3></div><div><p>Explored how processing near sensors affects latency, bandwidth, power use and hardware requirements, including trade-offs between local and cloud inference.</p></div></article>
-</section><footer>Tools: Python · YOLOv8 · Raspberry Pi · MQTT · SQLite · scikit-learn</footer>
+</section><footer>Tools: Python · YOLOv8 · Raspberry Pi · MQTT · SQLite · scikit-learn · html</footer>
 </main></body></html>
